@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>cforum</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>💬 cforum</h1>
+    <p>Proste forum społeczności</p>
+</header>
+
+<main>
+    <section class="new-post">
+        <h2>Dodaj post</h2>
+        <input id="author" placeholder="Twój nick">
+        <textarea id="content" placeholder="Napisz coś..."></textarea>
+        <button onclick="addPost()">Opublikuj</button>
+    </section>
+
+    <section>
+        <h2>Posty</h2>
+        <div id="posts"></div>
+    </section>
+</main>
+
+<footer>
+    cforum 1.0 — projekt
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
